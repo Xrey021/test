@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Живий екран за нахилом</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            color: white;
+            transition: background-color 0.05s linear;
+            overflow: hidden;
+        }
+        h1 {
+            text-align: center;
+            font-size: 2em;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+            pointer-events: none;
+            padding: 20px;
+        }
+        #permissionBtn {
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 10px;
+            background-color: rgba(255,255,255,0.2);
+            color: white;
+            cursor: pointer;
+            text-shadow: 1px 1px 4px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <h1 id="message">Поверніть пристрій, щоб змінити колір</h1>
+    <button id="permissionBtn" style="display:none;">Дозволити сенсор</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
